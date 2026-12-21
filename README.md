@@ -1,2 +1,2 @@
 # arpitapatidar-demo
-THis is my frist repository
+This is my first git repository.
